@@ -1,0 +1,168 @@
+
+.compareSec h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.compareCard {
+  overflow: auto;
+  background: white;
+  border-radius: 1.5rem;
+  border: 1px solid #e6e4e4;
+}
+
+.compareTable {
+  width: 100%;
+  min-width: 640px;
+  font-weight: 500;
+  border-collapse: collapse;
+}
+
+.compareTable th,
+.compareTable td {
+  padding: 1.25rem 1rem;
+  /* border-bottom: 1px solid rgba(15, 23, 42, 0.08); */
+  vertical-align: middle;
+}
+
+.compareTable th {
+  text-align: left;
+  font-weight: 700;
+  color: #111827;
+}
+
+.featureHeader {
+  min-width: 240px;
+}
+
+.whistleHeader,
+.otherHeader {
+  width: 1px;
+}
+
+.featureCell {
+  width: 50%;
+  font-weight: 500;
+  color: #111827;
+}
+
+.valueCell {
+  color: #374151;
+  text-align: center;
+}
+
+.columnHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  text-align: center;
+}
+
+.logo {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #5b39d9;
+  text-transform: lowercase;
+}
+
+.columnLabel {
+  font-weight: 700;
+  color: #111827;
+}
+
+.legendTitle {
+  display: inline-flex;
+  margin-bottom: 1rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.compareTable {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+}
+
+.compareTable th,
+.compareTable td {
+  padding: 1.25rem 1rem;
+  vertical-align: middle;
+}
+
+.compareTable th {
+  text-align: left;
+  font-weight: 700;
+  color: #111827;
+  font-size: 1.1rem;
+}
+
+.featureHeader {
+  min-width: 240px;
+}
+
+.whistleHeader,
+.otherHeader {
+  width: 1px;
+}
+
+.featureCell {
+  font-weight: 500;
+  color: #111827;
+}
+
+.valueCell {
+  color: #374151;
+}
+
+.columnHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  align-items: center;
+}
+.columnHeader img {
+  width: auto;
+  height: 1.5em;
+}
+
+.checkMark,
+.crossMark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: 700;
+}
+th:nth-child(2), td:nth-child(2) {
+  background: var(--color-accent);
+}
+
+.checkMark {
+  background: #00A76E;
+  color: white;
+}
+
+.crossMark {
+  background: #dc2626;
+  color: white;
+}
+
+
+@media (max-width: 640px) {
+  .checkMark,
+.crossMark {
+  width: 1.4rem;
+  height: 1.4rem;
+  font-size: .7rem;
+
+}
+  .compareTable th,
+.compareTable td {
+  padding: .45rem 1rem;
+  /* border-bottom: 1px solid rgba(15, 23, 42, 0.08); */
+  vertical-align: middle;
+}
+}

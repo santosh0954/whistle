@@ -1,0 +1,100 @@
+.hero {
+  background: #F6F3FC;
+  padding: 2rem 0 0;
+
+}
+.hero > div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hero .subtitle {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  font-weight: 500;
+  max-width: 25rem;
+  line-height: 1.5;
+}
+.heroBanner {
+  width: 50%;
+  max-width: 350px;
+}
+@media (min-width: 576px) {
+  .hero .subtitle {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    font-weight: 500;
+    max-width: 25rem;
+    line-height: 1.5;
+  }
+
+}
+
+
+/* form css  */
+
+.radioGroup {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 1.8rem;
+  font-weight: 500;
+}
+.radioGroup input[type="radio"] {
+  accent-color: var(--color-theme);
+  transform: scale(1.5);
+  margin-right: .5rem;
+
+}
+.bookCard {
+  background: var(--color-accent);
+  padding: 1.5rem 3rem 2rem;
+  border-radius: 1rem;
+}
+@media (min-width: 576px) {
+  .content {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+ }
+}
+.bookCard p {
+  font-size: 1.75rem;
+  font-weight: 600;
+  max-width: 50rem;
+}
+.bookCard img {
+  max-width: 10rem;
+}
+.bookCard button {
+  color: var(--color-theme);
+  background: transparent;
+  font-weight: 600;
+  margin-top: 1rem;
+  border: none;
+  font-family: inherit;
+  font-size: 1.1rem;
+}
+@keyframes scrollStrip {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+.benifitStrip {
+  overflow: hidden;
+}
+.benifitStrip ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  text-wrap: nowrap;
+  animation: scrollStrip 20s linear infinite;
+}
+.benifitStrip ul:hover {
+  animation-play-state: paused;
+}

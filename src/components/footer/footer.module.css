@@ -1,0 +1,52 @@
+.footer {
+  background: var(--color-dark);
+  color: white;
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+.footer h3 {
+  margin-top: 0;
+}
+.footer a {
+  font-size: 1.1rem;;
+}
+.footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.footer ul li {
+  margin-bottom: 0.8rem;
+}
+.fIcon {
+  height: 1.1em;
+  margin-right: .5em;
+  padding-top: .1em;
+
+}
+.socialLink {
+  display: inline-block;
+  padding: 0 .5em;
+}
+ .socialLink img {
+  height: 1.1em;
+  width: auto;
+
+}
+.footer .row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+@media (min-width: 576px) {
+  .footer .row  .col {
+    width: calc(50% - 1rem);
+  }
+
+}
+@media (min-width: 768px) {
+  .footer .row  .col {
+    width: calc(25% - 1rem);
+  }
+
+}

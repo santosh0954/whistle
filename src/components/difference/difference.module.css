@@ -1,0 +1,38 @@
+.diffSec {
+  background: var(--color-accent);
+}
+.diffSec > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+
+}
+.diffSec > div > :first-child {
+  background: white;
+  padding: 1.5rem;
+  width: 100%;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+@media (min-width: 768px) {
+  .diffSec > div > :first-child {
+    width: calc(60% - 1rem);
+  }
+  .diffSec > div > :last-child {
+    width: calc(40% - 1rem);
+    align-self: center;
+  }
+
+}
+.diffSec li {
+  display: flex;
+  gap: 1rem;
+}
+.diffSec li img {
+  width: 50px;
+}
+.diffSec li p {
+  margin-top: .5rem;
+}

@@ -1,0 +1,25 @@
+.resultCard {
+  background: var(--color-accent);
+  font-size: .875rem;
+  padding: .5rem;
+  border-radius: .5rem;
+}
+.resultCard .imgs {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: .5rem;
+  margin-bottom: 1rem;
+  text-align: center;
+  font-weight: 500;
+}
+.resultCard .imgs img {
+  width: 100%;
+}
+.resultCard table tr {
+  border-top: 1px solid #C8D0D0;
+}
+.resultCard table td {
+  padding-top: .4rem;
+  padding-bottom: .4rem;
+}

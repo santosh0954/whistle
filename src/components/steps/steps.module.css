@@ -1,0 +1,83 @@
+.stepSec {
+  background: var(--color-accent);
+}
+
+.stepSec > div:first-child {
+  background-color: white;
+  border-radius: 1rem;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.stepSec h2 {
+  max-width: 35rem;
+}
+.stepSec ul {
+  display: flex;
+  flex-wrap: wrap;
+}
+.stepSec ul li {
+  width: 100%;
+  display: flex;
+  align-items: start;
+  gap: 1rem;
+}
+
+.stepSec ul li span {
+  border: 5px solid var(--color-accent);
+  display: inline-flex;
+  width: 2.5rem;
+  height: 2.5rem;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  flex-shrink: 0;
+
+}
+.stepSec ul li p {
+  margin-top: .5rem;
+}
+
+/* callback section  */
+.callbackSec > div {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap-reverse;
+  gap: 1rem;
+  padding-inline: 1rem;
+  justify-content: space-between;
+
+}
+
+@media (min-width: 576px) {
+  .stepSec > div:first-child > :first-child {
+    width: 100%;
+  }
+  @media (min-width: 768px) {
+    .callbackSec > div {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap-reverse;
+  gap: 1rem;
+  padding-left: 5rem;
+  justify-content: space-between;
+
+}
+  .callbackSec > div > * {
+    width: calc(50% - 1rem);
+  }
+   .stepSec > div:first-child > :first-child {
+  width: calc(70% - 1rem);
+}
+   .stepSec > div:first-child > :last-child {
+  width: calc(30% - 1rem);
+}
+}
+  .stepSec ul li {
+    width: calc(50% - 1rem);
+  }
+}

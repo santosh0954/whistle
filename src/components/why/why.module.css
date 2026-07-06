@@ -1,0 +1,19 @@
+.whyCard {
+  background: var(--color-accent);
+  border-radius: 1.5rem;
+  overflow: hidden;
+  height: auto;
+}
+.whyCard strong {
+  font-size: 1.1rem;
+}
+.whyCard p {
+  color: #2f3737;
+}
+.whyCard img {
+  aspect-ratio: 7/7.5;
+  object-fit: cover;
+}
+.whyCard div {
+  padding: 1.5rem 1rem;
+}

@@ -1,0 +1,60 @@
+.productSec {
+  background: var(--color-accent);
+}
+
+.productSec > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+
+}
+@media (min-width: 576px) {
+  .productSec > div {
+    justify-content: space-between;
+    gap: 2rem;
+
+  }
+
+  .productSec > div > * {
+    flex: 1 0 0%;
+  }
+}
+
+.productCard {
+  background: white;
+  border-radius: 1rem;
+  padding: 2rem;
+  display: flex;
+  justify-content: space-between;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+.productCard > :last-child {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.productCard .price {
+  font-size: 1.5rem;
+  color: var(--color-theme);
+}
+.productCard a {
+  color: var(--color-theme);
+  font-weight: 600;
+}
+.productCard a img {
+  margin-left: 0.3rem;
+}
+.checkMark {
+  background: #00A76E;
+  display: inline-flex;
+  width: 1.1rem;
+  height: 1.1rem;
+  color: white;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  font-size: .7rem;
+  margin-right: 0.3rem;
+}
