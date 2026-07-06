@@ -47,8 +47,9 @@ Run the project's linter:
 npm run lint
 ```
 
-- Some section images was not downloadable in figma so i used only specific image to show the design, some design is changes in mobile screen unnecesserly, did try to match the design with responsiveness
-- did not got time to implement effect for smooth animation
+- Some section images could not be downloaded from Figma, so I used only the available images to represent the design.
+- Some elements in the mobile design differ slightly from the Figma design due to responsive adjustments. However, I tried to match the design as closely as possible.
+- I didn't have enough time to implement smooth animations and transition effects.
 
 ## Project structure (key files)
 
