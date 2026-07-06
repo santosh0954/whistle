@@ -5,7 +5,7 @@ import resultData from "../../data/results";
 import { Autoplay } from "swiper/modules";
 
 const swiperConfig = {
-  // modules: [Autoplay],
+  modules: [Autoplay],
   spaceBetween: 10,
   slidesPerView: 4,
   autoplay: {
