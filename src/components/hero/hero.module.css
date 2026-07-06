@@ -1,7 +1,6 @@
 .hero {
-  background: #F6F3FC;
+  background: #f6f3fc;
   padding: 2rem 0 0;
-
 }
 .hero > div {
   display: flex;
@@ -27,9 +26,7 @@
     max-width: 25rem;
     line-height: 1.5;
   }
-
 }
-
 
 /* form css  */
 
@@ -44,8 +41,66 @@
 .radioGroup input[type="radio"] {
   accent-color: var(--color-theme);
   transform: scale(1.5);
-  margin-right: .5rem;
-
+  margin-right: 0.5rem;
+}
+.formGroup {
+  position: relative;
+}
+.formGroup input {
+  font-family: inherit;
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+  font-size: 1.1rem;
+  transition: border-color 0.3s ease;
+}
+input[type="checkbox"] {
+  margin-right: 0.5rem;
+  transform: scale(1.2);
+  accent-color: var(--color-theme);
+}
+.inputForm {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  transition: all 0.3s;
+}
+.inputForm > * {
+  /* width: calc(50% - 1rem);
+   */
+  flex: 1 1 300px;
+}
+.inputForm > :last-child {
+  width: 100%;
+  flex-shrink: 0;
+}
+.formGroup label {
+  position: absolute;
+  left: 0.9rem;
+  top: 0.9rem;
+  font-size: 0.875rem;
+  color: #777;
+  font-weight: 500;
+  transition:
+    top 0.3s ease,
+    font-size 0.3s ease,
+    color 0.3s ease;
+}
+.formGroup input:focus {
+  border-color: #777;
+  outline: none;
+}
+.formGroup input:focus + label,
+.formGroup input:not(:placeholder-shown) + label {
+  top: -6px;
+  font-size: 12px;
+  color: #555;
+  background-color: #ffffff;
+  padding: 0 4px;
+  border-radius: 4px;
+  left: 8px;
 }
 .bookCard {
   background: var(--color-accent);
@@ -54,10 +109,10 @@
 }
 @media (min-width: 576px) {
   .content {
-   display: flex;
-   justify-content: space-between;
-   align-items: center;
- }
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
 }
 .bookCard p {
   font-size: 1.75rem;
@@ -97,4 +152,8 @@
 }
 .benifitStrip ul:hover {
   animation-play-state: paused;
+}
+.disabled {
+  opacity: 0.7;
+  pointer-events: none;
 }

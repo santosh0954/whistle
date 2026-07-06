@@ -2,6 +2,10 @@
 
 A small React app built with Vite and TypeScript.
 
+- Some section images could not be downloaded from Figma, so I used only the available images to represent the design.
+- Some elements in the mobile design differ slightly from the Figma design due to responsive adjustments. However, I tried to match the design as closely as possible.
+- I didn't have enough time to implement smooth animations and transition effects.
+
 ## Prerequisites
 
 - Node.js 18.x or later
@@ -46,10 +50,6 @@ Run the project's linter:
 ```bash
 npm run lint
 ```
-
-- Some section images could not be downloaded from Figma, so I used only the available images to represent the design.
-- Some elements in the mobile design differ slightly from the Figma design due to responsive adjustments. However, I tried to match the design as closely as possible.
-- I didn't have enough time to implement smooth animations and transition effects.
 
 ## Project structure (key files)
 

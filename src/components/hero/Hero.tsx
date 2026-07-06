@@ -1,8 +1,20 @@
 import heroChar from "../../assets/hero-char.png"
 import styles from "./hero.module.css"
 import cloveIcon from "../../assets/clove-icon.png"
+import { useState, type ChangeEvent } from "react"
 
 function Hero() {
+  const [formData, setFormData] = useState({
+    name: "",
+    email: "",
+    teethConcern: null,
+  });
+  const handleChange = (e: ChangeEvent<HTMLInputElement>) => {
+    const { name, value } = e.target;
+    setFormData(prev => ({
+      ...prev, [name]: value
+    }))
+  }
   return (
     <>
       {/* banner section  */}
@@ -21,13 +33,27 @@ function Hero() {
         <div className="sub-container">
           <h2 className="text-center mt-0">Do you have Teeth Gaps or Crooked Teeth?</h2>
           <form>
-
             <div className={"text-center " + styles.radioGroup}>
               <label>
-                <input type="radio" name="teeth-concern" /> Yes
+                <input onChange={handleChange} type="radio" name="teethConcern" value="yes" checked={formData.teethConcern == "yes"} /> Yes
               </label>
               <label>
-                <input type="radio" name="teeth-concern" /> NO
+                <input onChange={handleChange} type="radio" name="teethConcern" value="no" checked={formData.teethConcern == "no"} /> NO
+              </label>
+            </div>
+            <div className={styles.inputForm + " mb-5 " + (formData.teethConcern == "yes" ? "" : styles.disabled)} >
+              <div className={styles.formGroup}>
+                <input type="text" placeholder=" " id="name" />
+                <label htmlFor="name">First Name</label>
+              </div>
+              <div className={styles.formGroup}>
+                <input type="text" placeholder=" " id="mobno" />
+                <label htmlFor="mobno">Mob No</label>
+              </div>
+              <button className="btn-theme">Book a Free Scan</button>
+              <label>
+                <input type="checkbox" name="consent" />
+                <span className="text-muted">I hereby consent to receive calls / messages from Whistle and its partners and override DND settings.</span>
               </label>
             </div>
           </form>
