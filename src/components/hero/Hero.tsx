@@ -7,7 +7,7 @@ function Hero() {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
-    teethConcern: null,
+    teethConcern: "yes",
   });
   const handleChange = (e: ChangeEvent<HTMLInputElement>) => {
     const { name, value } = e.target;
