@@ -16,7 +16,7 @@ function Product() {
           <div>
             <h3 className='mt-0'>Whistle Aligners</h3>
             <del>Rs 84,000</del>
-            <p className='mb-1 mt-2'>Starting at <strong className={styles.price}>Rs 47,999</strong></p>
+            <p className='mb-1 mt-2'>Starting at <strong className={styles.price + " text-nowrap"}>Rs 47,999</strong></p>
             <p className="text-muted small mt-0 mb-4">inc. of all taxes</p>
             <p className='small mb-2 '><span className={styles.checkMark}>✔</span> Offer valid for a limited time</p>
             <p className='small mb-0 mt-0'><span className={styles.checkMark}>✔</span> Easy financing options</p>

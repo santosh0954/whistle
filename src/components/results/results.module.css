@@ -1,25 +1,29 @@
 .resultCard {
   background: var(--color-accent);
-  font-size: .875rem;
-  padding: .5rem;
-  border-radius: .5rem;
+  font-size: 0.875rem;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
 }
 .resultCard .imgs {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: .5rem;
+  gap: 0.5rem;
   margin-bottom: 1rem;
   text-align: center;
   font-weight: 500;
 }
+.resultCard .imgs div {
+  flex: 1;
+}
 .resultCard .imgs img {
   width: 100%;
 }
+
 .resultCard table tr {
-  border-top: 1px solid #C8D0D0;
+  border-top: 1px solid #c8d0d0;
 }
 .resultCard table td {
-  padding-top: .4rem;
-  padding-bottom: .4rem;
+  padding-top: 0.4rem;
+  padding-bottom: 0.4rem;
 }

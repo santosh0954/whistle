@@ -17,6 +17,7 @@
 .heroBanner {
   width: 50%;
   max-width: 350px;
+  align-self: end;
 }
 @media (min-width: 576px) {
   .hero .subtitle {
@@ -104,7 +105,7 @@ input[type="checkbox"] {
 }
 .bookCard {
   background: var(--color-accent);
-  padding: 1.5rem 3rem 2rem;
+  padding: 1.5rem 2rem 2rem;
   border-radius: 1rem;
 }
 @media (min-width: 576px) {

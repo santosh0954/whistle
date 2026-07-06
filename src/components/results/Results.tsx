@@ -5,7 +5,7 @@ import resultData from "../../data/results";
 import { Autoplay } from "swiper/modules";
 
 const swiperConfig = {
-  modules: [Autoplay],
+  // modules: [Autoplay],
   spaceBetween: 10,
   slidesPerView: 4,
   autoplay: {
@@ -43,9 +43,9 @@ const swiperConfig = {
 
 function Results() {
   return (
-    <section className="py-5">
+    <section className="py-5 container">
       <h2 className="sec-title text-center">Results You’ll Love</h2>
-      <Swiper {...swiperConfig} className="container">
+      <Swiper {...swiperConfig}>
         {resultData.map((item) => (
           <SwiperSlide key={item.id} className={styles.resultCard}>
             <div className={styles.imgs}>
