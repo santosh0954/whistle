@@ -6,7 +6,7 @@ import { useState, type ChangeEvent } from "react"
 function Hero() {
   const [formData, setFormData] = useState({
     name: "",
-    email: "",
+    mobno: "",
     teethConcern: "yes",
   });
   const handleChange = (e: ChangeEvent<HTMLInputElement>) => {
@@ -43,11 +43,11 @@ function Hero() {
             </div>
             <div className={styles.inputForm + " mb-5 " + (formData.teethConcern == "yes" ? "" : styles.disabled)} >
               <div className={styles.formGroup}>
-                <input type="text" placeholder=" " id="name" />
-                <label htmlFor="name">First Name</label>
+                <input type="text" placeholder=" " id="name" name="name" value={formData.name} onChange={handleChange} />
+                <label htmlFor="name">Full Name</label>
               </div>
               <div className={styles.formGroup}>
-                <input type="text" placeholder=" " id="mobno" />
+                <input type="number" inputMode="numeric" placeholder=" " id="mobno" name="mobno" value={formData.mobno} onChange={handleChange} />
                 <label htmlFor="mobno">Mob No</label>
               </div>
               <button className="btn-theme">Book a Free Scan</button>
